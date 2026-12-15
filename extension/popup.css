@@ -1,0 +1,9 @@
+html { background: var(--wm-surface, white); }
+.wm-popup { box-sizing: border-box; width: 364px; margin: 0; padding: 16px 18px 8px; background: var(--wm-surface); }
+.wm-popup-header { display: flex; align-items: center; gap: 10px; padding-bottom: 12px; border-bottom: 1px solid var(--wm-border); }
+.wm-popup-header h1 { font-size: 17px; font-weight: 650; letter-spacing: -.03em; margin: 0; }
+#wm-enabled { margin-inline-start: auto; font-size: 12px; color: var(--wm-muted); padding: 4px; min-height: 34px; }
+.wm-popup main[inert] { opacity: .5; }
+.wm-popup .wm-field { margin: 12px 0; }
+.wm-popup .wm-toggle { padding-block: 10px; }
+.wm-popup .wm-settings-footer { padding-top: 4px; }

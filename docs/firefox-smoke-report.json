@@ -1,0 +1,101 @@
+{
+  "checks": [
+    {
+      "label": "German / Vector 2022",
+      "url": "https://de.wikipedia.org/wiki/Sonnensystem",
+      "active": true,
+      "article": 36578,
+      "navigation": 18,
+      "scrollWidth": 1440,
+      "title": "Sonnensystem",
+      "width": 1440
+    },
+    {
+      "label": "Real browser.storage persistence after reload",
+      "passed": true
+    },
+    {
+      "label": "Neutral dark, original forest palette and selectable clear links",
+      "passed": true
+    },
+    {
+      "label": "Image viewer, larger source, zoom and close on real Wikipedia",
+      "passed": true
+    },
+    {
+      "label": "Real article at narrow window width",
+      "width": 500,
+      "passed": true
+    },
+    {
+      "label": "English / infobox",
+      "url": "https://en.wikipedia.org/wiki/Albert_Einstein",
+      "active": true,
+      "article": 203528,
+      "navigation": 41,
+      "scrollWidth": 1440,
+      "title": "Albert Einstein",
+      "width": 1440
+    },
+    {
+      "label": "Legacy Vector",
+      "url": "https://de.wikipedia.org/wiki/Sonnensystem?useskin=vector",
+      "active": true,
+      "article": 36866,
+      "navigation": 18,
+      "scrollWidth": 1440,
+      "title": "Sonnensystem",
+      "width": 1440
+    },
+    {
+      "label": "Monobook",
+      "url": "https://de.wikipedia.org/wiki/Sonnensystem?useskin=monobook",
+      "active": true,
+      "article": 36866,
+      "navigation": 18,
+      "scrollWidth": 1440,
+      "title": "Sonnensystem",
+      "width": 1440
+    },
+    {
+      "label": "Minerva",
+      "url": "https://de.wikipedia.org/wiki/Sonnensystem?useskin=minerva",
+      "active": true,
+      "article": 36856,
+      "navigation": 18,
+      "scrollWidth": 1440,
+      "title": "Sonnensystem",
+      "width": 1440
+    },
+    {
+      "label": "Arabic / RTL",
+      "url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%86%D8%B8%D8%A7%D9%85_%D8%A7%D9%84%D8%B4%D9%85%D8%B3%D9%8A",
+      "active": true,
+      "article": 104370,
+      "navigation": 32,
+      "scrollWidth": 1440,
+      "title": "المجموعة الشمسية",
+      "width": 1440
+    },
+    {
+      "label": "Main page left unchanged",
+      "passed": true
+    }
+  ],
+  "screenshots": [
+    "desktop-light",
+    "desktop-settings",
+    "desktop-dark",
+    "desktop-forest",
+    "image-viewer",
+    "desktop-sepia",
+    "mobile",
+    "english",
+    "minerva",
+    "rtl"
+  ],
+  "firefox": "162.0",
+  "package": "dist/wiki_modern-1.2.0.zip",
+  "addonId": "wiki-modern@local.extension",
+  "passed": true
+}

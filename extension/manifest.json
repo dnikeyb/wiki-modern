@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Wiki Modern",
+  "version": "1.2.0",
+  "description": "Wikipedia mit klarem Leselayout, Inhaltsnavigation, Lesefortschritt und anpassbaren Farben und Schriften.",
+  "permissions": ["storage"],
+  "icons": { "48": "icons/icon.svg", "96": "icons/icon.svg" },
+  "action": {
+    "default_title": "Wiki Modern – Leseeinstellungen",
+    "default_popup": "popup.html",
+    "default_icon": "icons/icon.svg"
+  },
+  "content_scripts": [{
+    "matches": ["https://*.wikipedia.org/wiki/*", "https://*.wikipedia.org/w/index.php*"],
+    "js": ["common.js", "content.js"],
+    "css": ["styles.css"],
+    "run_at": "document_idle"
+  }],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "wiki-modern@local.extension",
+      "strict_min_version": "142.0",
+      "data_collection_permissions": { "required": ["none"] }
+    }
+  }
+}
